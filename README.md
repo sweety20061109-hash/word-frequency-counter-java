@@ -19,10 +19,7 @@ The Word Frequency Counter is a Java-based application that counts the frequency
 To understand and implement Java Collection Framework concepts for counting word occurrences efficiently.
 
 ## Repository Type
-Group Project
-
-## Developed By
-Team Members – B.Tech Students
+indiviual Project
 
 ## Guide
 Dr. K. Anuradha
